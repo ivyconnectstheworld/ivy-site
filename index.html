@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ivy｜探究型スタディツアー</title>
+  <meta name="description" content="スマホで世界を知れる時代に、あえて現地へ。学生が企画・運営する探究型スタディツアーの共同体『Ivy』。">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ivy｜探究型スタディツアー">
+  <meta property="og:description" content="考え方や価値観を揺さぶる“原体験”を提供し、日本の若者と世界の距離を近づけます。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/ogp.jpg">
+  <meta property="og:url" content="https://<username>.github.io/">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@">
+  <!-- Favicon (任意で差し替え) -->
+  <link rel="icon" href="/assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand: #0ea5e9; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, "Noto Sans JP", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+  </style>
+  <!-- GA4（IDがあれば差し替え） -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config','G-XXXXXXXXXX');</script> -->
+  <meta name="theme-color" content="#0ea5e9">
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-100">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-bold text-lg">
+        <img src="/assets/logo.svg" alt="Ivy ロゴ" class="h-7 w-7"> Ivy
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold">
+        <a href="#about" class="hover:text-slate-900 text-slate-600">Ivyとは</a>
+        <a href="#programs" class="hover:text-slate-900 text-slate-600">プログラム</a>
+        <a href="#voice" class="hover:text-slate-900 text-slate-600">参加者の声</a>
+        <a href="#partners" class="hover:text-slate-900 text-slate-600">パートナー</a>
+        <a href="#contact" class="px-3 py-2 rounded-xl bg-slate-900 text-white hover:bg-slate-700">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative isolate overflow-hidden bg-gradient-to-b from-sky-50 to-white">
+    <div class="mx-auto max-w-7xl px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="inline-block text-sky-700 font-semibold tracking-wide">Explore the World, Shape Your Future</p>
+        <h1 class="mt-3 text-4xl md:text-5xl font-extrabold leading-tight">スマホで世界を知れる時代に<br><span class="text-sky-600">あえて現地へ飛び立つ。</span></h1>
+        <p class="mt-5 text-lg text-slate-600">学生が企画・運営する探究型スタディツアーを年2回実施。価値観を揺さぶる<span class="font-semibold">原体験</span>を通じて、世界と日本の若者の距離をぐっと近づけます。</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#contact" class="px-5 py-3 rounded-xl bg-sky-600 text-white font-semibold hover:bg-sky-500">問い合わせ・協賛のご相談</a>
+          <a href="#programs" class="px-5 py-3 rounded-xl border border-slate-300 font-semibold hover:bg-slate-50">プログラムを見る</a>
+        </div>
+        <!-- Socials (任意) -->
+        <div class="mt-5 flex items-center gap-4 text-slate-500 text-sm">
+          <a href="#" aria-label="Instagram" class="hover:text-slate-800">Instagram</a>
+          <span>·</span>
+          <a href="#" aria-label="LINE" class="hover:text-slate-800">LINE</a>
+          <span>·</span>
+          <a href="#" aria-label="Note" class="hover:text-slate-800">Note</a>
+        </div>
+      </div>
+      <div>
+        <img src="/assets/hero.jpg" alt="Ivy スタディツアーの様子" class="w-full rounded-3xl shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props -->
+  <section class="mx-auto max-w-7xl px-4 py-14">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold">学生主導×専門伴走</h3>
+        <p class="mt-2 text-slate-600">現役学生が自ら設計・運営。現地協力者と専門家が伴走し、机上の学びを越える体験を提供。</p>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold">探究型デザイン</h3>
+        <p class="mt-2 text-slate-600">事前・事後のリフレクションを体系化。気づきが次の行動へつながるカリキュラム。</p>
+      </div>
+      <div class="p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <h3 class="text-lg font-bold">実績と変化</h3>
+        <p class="mt-2 text-slate-600">累計3回の実施、満足度は最高評価。休学・海外挑戦を決断する参加者も複数。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-slate-50 border-y border-slate-100">
+    <div class="mx-auto max-w-7xl px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <img src="/assets/about.jpg" alt="現地でのフィールドワーク" class="w-full rounded-3xl shadow-md">
+      </div>
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Ivyとは</h2>
+        <p class="mt-4 text-slate-700 leading-relaxed">Ivyは、異文化の只中で「自分の軸」を磨く場。現地の課題や人に出会い、対話し、手と頭を動かす。その濃密な数日間を、事前・事後のプログラムで学びへ転化します。</p>
+        <ul class="mt-6 space-y-3 text-slate-700">
+          <li class="flex gap-3"><span class="text-sky-600">•</span> 対象：中高生／大学生</li>
+          <li class="flex gap-3"><span class="text-sky-600">•</span> 実施回数：年2回（予定）</li>
+          <li class="flex gap-3"><span class="text-sky-600">•</span> 料金目安：2週間 25万円＋交通（例）</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="mx-auto max-w-7xl px-4 py-16">
+    <div class="mb-8">
+      <h2 class="text-2xl md:text-3xl font-extrabold">プログラム例</h2>
+      <p class="mt-2 text-slate-600">過去実施や今後予定のスタディツアーの例です（詳細は随時更新）。</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Card 1 -->
+      <article class="rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        <img src="/assets/program-1.jpg" alt="バリ島研修" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">バリ島：コミュニティと観光の再設計</h3>
+          <p class="mt-2 text-sm text-slate-600">ローカルと共創する観光のかたちを探究。ホームビジット／小規模事業者インタビュー。</p>
+          <div class="mt-4 text-sm text-slate-500">期間：14日｜対象：高校生〜大学生</div>
+        </div>
+      </article>
+      <!-- Card 2 -->
+      <article class="rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        <img src="/assets/program-2.jpg" alt="台湾フィールドワーク" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">台湾：スタートアップ生態系に学ぶ</h3>
+          <p class="mt-2 text-sm text-slate-600">現地起業家や学生と交流し、プロトタイプ発想を体験。</p>
+          <div class="mt-4 text-sm text-slate-500">期間：7日｜対象：大学生中心</div>
+        </div>
+      </article>
+      <!-- Card 3 -->
+      <article class="rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+        <img src="/assets/program-3.jpg" alt="東南アジア農村研修" class="h-44 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">東南アジア：農と水のフィールド</h3>
+          <p class="mt-2 text-sm text-slate-600">水資源と地域産業の循環を学び、プロジェクト提案へ。</p>
+          <div class="mt-4 text-sm text-slate-500">期間：10日｜対象：高校生〜大学院生</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="bg-slate-50 border-y border-slate-100">
+    <div class="mx-auto max-w-7xl px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-extrabold">参加者の声</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <blockquote class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <p class="text-slate-700">「価値観が一気に広がり、将来像が明確になった。休学して海外に挑戦する決意ができた。」</p>
+          <footer class="mt-4 text-sm text-slate-500">大学2年・参加者</footer>
+        </blockquote>
+        <blockquote class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <p class="text-slate-700">「現地の人と働く難しさと面白さを体感。帰国後も関係が続いている。」</p>
+          <footer class="mt-4 text-sm text-slate-500">高校3年・参加者</footer>
+        </blockquote>
+        <blockquote class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <p class="text-slate-700">「事前・事後のリフレクションで、体験が知に変わる設計がよかった。」</p>
+          <footer class="mt-4 text-sm text-slate-500">大学院1年・参加者</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section id="partners" class="mx-auto max-w-7xl px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-extrabold">パートナー</h2>
+    <p class="mt-2 text-slate-600">連携団体・協賛企業（一部）。ロゴは掲載許諾の範囲で表示します。</p>
+    <div class="mt-6 grid grid-cols-2 md:grid-cols-6 gap-6 items-center">
+      <img src="/assets/partner-1.svg" alt="Partner 1" class="h-10 mx-auto opacity-70">
+      <img src="/assets/partner-2.svg" alt="Partner 2" class="h-10 mx-auto opacity-70">
+      <img src="/assets/partner-3.svg" alt="Partner 3" class="h-10 mx-auto opacity-70">
+      <img src="/assets/partner-4.svg" alt="Partner 4" class="h-10 mx-auto opacity-70">
+      <img src="/assets/partner-5.svg" alt="Partner 5" class="h-10 mx-auto opacity-70">
+      <img src="/assets/partner-6.svg" alt="Partner 6" class="h-10 mx-auto opacity-70">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-slate-900 text-white">
+    <div class="mx-auto max-w-3xl px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-extrabold">お問い合わせ</h2>
+      <p class="mt-2 text-slate-300">協賛・受託研修・共同PJのご相談、資料請求はこちらから。</p>
+      <!-- 1) Googleフォームの埋め込み（おすすめ）-->
+      <!-- 下のsrcをあなたのフォームURLへ差し替え -->
+      <div class="mt-6 rounded-2xl overflow-hidden border border-slate-700 shadow-sm">
+        <iframe src="https://docs.google.com/forms/d/e/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/viewform?embedded=true" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0" title="お問い合わせフォーム">読み込んでいます…</iframe>
+      </div>
+      <!-- 2) もしくは Formspree を使う場合は、下のフォームを有効化（action差し替え）
+      <form action="https://formspree.io/f/xxxxxx" method="POST" class="mt-8 grid gap-4">
+        <input name="name" required placeholder="お名前" class="px-4 py-3 rounded-xl text-slate-900">
+        <input name="email" required type="email" placeholder="メールアドレス" class="px-4 py-3 rounded-xl text-slate-900">
+        <textarea name="message" required rows="5" placeholder="お問い合わせ内容" class="px-4 py-3 rounded-xl text-slate-900"></textarea>
+        <button class="px-5 py-3 rounded-xl bg-sky-500 font-semibold hover:bg-sky-400">送信する</button>
+      </form> -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-10 text-sm">
+      <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+        <img src="/assets/logo-mark.svg" alt="Ivy" class="h-6">
+        <div class="grow">© <span id="y"></span> Ivy. All rights reserved.</div>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-white">プライバシーポリシー</a>
+          <a href="#" class="hover:text-white">運営者情報</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
